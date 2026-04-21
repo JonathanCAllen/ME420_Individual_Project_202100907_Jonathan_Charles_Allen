@@ -1,0 +1,45 @@
+# Word/Office temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+*.tmp
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+*.bbl
+*.blg
+
+# PDF (comment out if you WANT to track PDFs)
+# *.pdf
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# MATLAB
+*.asv
+*.m~
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# Large data files
+*.csv
+*.mat
+*.dat
+*.h5

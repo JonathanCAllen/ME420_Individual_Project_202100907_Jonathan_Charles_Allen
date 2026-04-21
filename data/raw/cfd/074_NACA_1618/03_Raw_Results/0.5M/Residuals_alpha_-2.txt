@@ -1,0 +1,592 @@
+Transcript Start Time:  01:05:56, 15 Apr 2026 GMT Summer Time 
+Current Directory: "C:\Users\Public\074_NACA_1618\02_Automation"
+
+Build Time: Nov 26 2024 13:23:52 EST  Build Id: 10210 
+Executable Path: C:/PROGRA~1/ANSYSI~1/v251/fluent/ntbin/win64/fluent.exe
+
+----------------------------------------------------------------------------------
+ID    Hostname        Core  O.S.         PID     Vendor                          
+----------------------------------------------------------------------------------
+n5    CML-JWR411X-EI  6/20  Windows-x64  135148  Intel(R) Core(TM) i5-14500      
+n4    CML-JWR411X-EI  5/20  Windows-x64  137912  Intel(R) Core(TM) i5-14500      
+n3    CML-JWR411X-EI  4/20  Windows-x64  141512  Intel(R) Core(TM) i5-14500      
+n2    CML-JWR411X-EI  3/20  Windows-x64  140124  Intel(R) Core(TM) i5-14500      
+n1    CML-JWR411X-EI  2/20  Windows-x64  138940  Intel(R) Core(TM) i5-14500      
+n0*   CML-JWR411X-EI  1/20  Windows-x64  142144  Intel(R) Core(TM) i5-14500      
+host  CML-JWR411X-EI        Windows-x64  126236  Intel(R) Core(TM) i5-14500      
+
+MPI Option Selected: intel
+Selected system interconnect: default
+----------------------------------------------------------------------------------
+
+Cortex Process ID: 118980 
+License Server Path: 1055@ansys.license.strath.ac.uk 
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.807567e-06
+	3		1.431722e-06
+        Stabilizing ads-0 to enhance linear solver robustness.
+	4		7.912947e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	5		2.773637e-08
+	6		1.423928e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	7		1.820414e-06
+        Stabilizing ads-0 to enhance linear solver robustness.
+	8		1.318623e-07
+	9		1.653316e-07
+	10		1.521362e-06
+
+Hybrid initialization is done.
+
+Warning: convergence tolerance of 1.000000e-06 not reached
+during Hybrid Initialization.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  1.5485e-01  9.5319e-04  3.6733e-03  7.4940e-01  4.5783e-01 -5.0505e+02  4.3041e+03  7.7307e+02  3.3937e+01  0:01:47  990
+
+ Reversed flow on 377 faces (53.0% area) of pressure-outlet 6.
+    20  1.8795e-02  2.0594e-04  3.4861e-04  7.8961e-02  2.1118e-01 -2.3447e+01  2.4488e+01  3.0082e+01  2.0100e+01  0:01:50  980
+
+ Reversed flow on 359 faces (40.2% area) of pressure-outlet 6.
+    30  2.0662e-03  8.2830e-06  5.9918e-06  3.0087e-04  1.3554e-01 -4.4857e+00 -5.0827e+00  5.1717e+00  5.9076e+00  0:02:10  970
+
+ Reversed flow on 371 faces (48.8% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 205 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 223 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 505 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 1201 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 3207 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 6003 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 7442 cells 
+    40  1.1546e-03  1.6586e-06  1.0556e-06  2.3585e-05  4.7473e-03 -5.7192e-01  6.4133e+01 -2.2321e+01  1.4337e+00  0:03:40  960
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 8275 cells 
+
+ Reversed flow on 275 faces (23.4% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 8883 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 9693 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 10621 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 11613 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 12355 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 13093 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 13123 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 13200 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 14069 cells 
+    50  7.2950e-04  8.0806e-07  7.3650e-07  9.9659e-06  5.2167e-04  8.3754e+00  4.0507e+01 -3.0404e+00  1.0945e+00  0:04:45  950
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 15129 cells 
+
+ Reversed flow on 239 faces (7.3% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 15522 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 14602 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 11665 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 7952 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 6660 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 6415 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 5605 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 5424 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 5195 cells 
+    60  4.7449e-04  4.3162e-07  5.5217e-07  1.9186e-06  1.1712e-04  1.1375e-01  8.8207e-01  4.5621e-02  2.9457e-01  0:04:50  940
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 4509 cells 
+
+ Reversed flow on 326 faces (15.9% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 3215 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 2232 cells 
+        Negative k in 2636 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 1749 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 1502 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 664 cells 
+        Negative k in 369 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 639 cells 
+        Negative k in 7961 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 601 cells 
+        Negative k in 1616 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 381 cells 
+        Negative k in 759 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 324 cells 
+    70  1.3591e-04  1.4092e-07  3.5941e-07  1.7515e-06  4.2058e-05  1.9491e-02  2.1493e-01  9.2762e-03  1.7275e-01  0:06:40  930
+        Negative k in 2133 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 446 cells 
+
+ Reversed flow on 299 faces (7.4% area) of pressure-outlet 6.
+        Negative k in 181 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 413 cells 
+        Negative k in 2832 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 221 cells 
+        Negative k in 674 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 205 cells 
+        Negative k in 703 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 206 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 437 cells 
+        Negative k in 756 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 411 cells 
+        Negative k in 1835 cells after linear solve.
+        Negative omega in 277 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 407 cells 
+        Negative k in 967 cells after linear solve.
+        Negative omega in 409 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 324 cells 
+        Negative k in 136 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 309 cells 
+    80  9.5284e-05  3.4432e-07  3.9484e-07  3.6808e-05  1.9906e-03  2.7484e-02  1.2340e-02  1.5427e-02  1.3542e-01  0:06:29  920
+        Negative k in 2931 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 279 cells 
+
+ Reversed flow on 233 faces (2.4% area) of pressure-outlet 6.
+        Negative k in 508 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 165 cells 
+        Negative k in 269 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 140 cells 
+        Negative k in 144 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 129 cells 
+        Negative k in 919 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 123 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 120 cells 
+        Negative omega in 197 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 101 cells 
+        Negative k in 1912 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 95 cells 
+        Negative k in 2272 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 84 cells 
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Negative k in 2115 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 62 cells 
+    90  5.1318e-05  3.2997e-07  3.2155e-07  3.2275e-05  1.4431e-04  3.3115e-02 -7.8060e-02  1.6507e-02  1.4101e-01  0:08:29  910
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 26 cells 
+
+ Reversed flow on 248 faces (1.5% area) of pressure-outlet 6.
+        Negative k in 5574 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 18 cells 
+        Negative k in 4701 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 17 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 16 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 17 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 18 cells 
+        Negative k in 2668 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 15 cells 
+        Negative k in 3451 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 11 cells 
+        Negative k in 3844 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 9 cells 
+        Negative k in 2390 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 10 cells 
+   100  2.9128e-05  2.2332e-07  1.5483e-07  6.5901e-05  2.0990e-05  2.0472e-02 -1.4609e-01  1.4666e-02  1.4623e-01  0:06:01  900
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 11 cells 
+
+ Reversed flow on 236 faces (1.1% area) of pressure-outlet 6.
+        Negative k in 2616 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 11 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 12 cells 
+        Negative k in 1305 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 12 cells 
+        Negative k in 2500 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 11 cells 
+        Negative k in 751 cells after linear solve.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 10 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 7 cells 
+        Negative k in 1117 cells after linear solve.
+   110  1.3550e-05  1.9009e-07  7.5321e-08  9.7877e-07  5.7499e-06  2.8288e-02 -1.1053e-01  1.4677e-02  1.4727e-01  0:07:44  890
+        Negative k in 1403 cells after linear solve.
+        Negative omega in 120 cells after linear solve.
+
+ Reversed flow on 223 faces (0.8% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Negative k in 425 cells after linear solve.
+        Negative k in 113 cells after linear solve.
+        Negative k in 143 cells after linear solve.
+        Negative k in 236 cells after linear solve.
+   120  9.0485e-06  2.9614e-07  5.0723e-08  8.4728e-06  2.2969e-06  2.9087e-02 -1.0453e-01  1.4740e-02  1.4693e-01  0:07:43  880
+
+ Reversed flow on 227 faces (0.8% area) of pressure-outlet 6.
+        Negative k in 529 cells after linear solve.
+        Negative k in 352 cells after linear solve.
+        Negative k in 345 cells after linear solve.
+        Negative k in 580 cells after linear solve.
+        Negative k in 311 cells after linear solve.
+   130  5.8595e-06  2.4016e-07  2.6826e-08  1.3363e-05  1.2199e-06  2.9195e-02 -1.0370e-01  1.4722e-02  1.4694e-01  0:06:41  870
+
+ Reversed flow on 229 faces (0.9% area) of pressure-outlet 6.
+        Negative k in 564 cells after linear solve.
+        Negative k in 103 cells after linear solve.
+        Negative k in 99 cells after linear solve.
+        Negative k in 167 cells after linear solve.
+        Negative k in 334 cells after linear solve.
+   140  5.7972e-06  2.9428e-07  5.0073e-08  1.7350e-06  6.8756e-07  2.9175e-02 -1.0377e-01  1.4701e-02  1.4695e-01  0:07:01  860
+
+ Reversed flow on 234 faces (1.0% area) of pressure-outlet 6.
+        Negative k in 320 cells after linear solve.
+        Negative k in 11 cells after linear solve.
+        Negative k in 399 cells after linear solve.
+        Negative k in 81 cells after linear solve.
+   150  1.6499e-06  2.7999e-07  1.2735e-08  2.5307e-06  4.7893e-07  2.9169e-02 -1.0383e-01  1.4686e-02  1.4693e-01  0:05:47  850
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   160  7.1159e-07  2.9697e-07  1.3203e-08  1.0119e-06  2.9282e-07  2.9166e-02 -1.0385e-01  1.4675e-02  1.4694e-01  0:05:47  840
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   170  8.9608e-07  2.8622e-07  1.3578e-08  8.3871e-07  2.2810e-07  2.9168e-02 -1.0383e-01  1.4669e-02  1.4694e-01  0:05:46  830
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   180  8.2629e-07  2.7569e-07  1.0930e-08  6.3870e-07  1.7371e-07  2.9166e-02 -1.0382e-01  1.4666e-02  1.4694e-01  0:05:38  820
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   190  5.8830e-07  2.6423e-07  9.1457e-09  5.4612e-07  1.9609e-07  2.9163e-02 -1.0383e-01  1.4665e-02  1.4694e-01  0:05:47  810
+
+ Reversed flow on 238 faces (1.1% area) of pressure-outlet 6.
+   200  4.2389e-07  2.5702e-07  8.9787e-09  4.9817e-07  1.3900e-07  2.9162e-02 -1.0384e-01  1.4665e-02  1.4694e-01  0:05:36  800
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   210  3.5590e-07  2.5182e-07  7.8517e-09  4.5616e-07  1.1560e-07  2.9157e-02 -1.0386e-01  1.4664e-02  1.4694e-01  0:05:29  790
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   220  3.0349e-07  2.4712e-07  7.4898e-09  4.1901e-07  1.0786e-07  2.9156e-02 -1.0386e-01  1.4664e-02  1.4694e-01  0:05:28  780
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   230  2.8596e-07  2.4296e-07  7.3608e-09  3.8741e-07  1.0195e-07  2.9156e-02 -1.0386e-01  1.4664e-02  1.4694e-01  0:05:24  770
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   240  2.8202e-07  2.3942e-07  7.0201e-09  3.5965e-07  1.2057e-07  2.9155e-02 -1.0386e-01  1.4664e-02  1.4694e-01  0:05:22  760
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   250  2.5273e-07  2.3581e-07  6.7615e-09  3.3465e-07  9.5075e-08  2.9147e-02 -1.0390e-01  1.4664e-02  1.4694e-01  0:05:41  750
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   260  2.6775e-07  2.3309e-07  6.8016e-09  3.1595e-07  9.1073e-08  2.9147e-02 -1.0390e-01  1.4664e-02  1.4694e-01  0:05:19  740
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   270  2.6739e-07  2.3064e-07  6.6412e-09  2.9940e-07  1.3111e-07  2.9160e-02 -1.0384e-01  1.4664e-02  1.4694e-01  0:05:09  730
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   280  2.5869e-07  2.2815e-07  6.7471e-09  2.8249e-07  8.7131e-08  2.9147e-02 -1.0389e-01  1.4663e-02  1.4694e-01  0:05:10  720
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   290  2.6917e-07  2.2591e-07  6.6836e-09  2.6869e-07  8.4379e-08  2.9147e-02 -1.0389e-01  1.4663e-02  1.4694e-01  0:05:10  710
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   300  2.3874e-07  2.2389e-07  6.5667e-09  2.5654e-07  8.2415e-08  2.9147e-02 -1.0389e-01  1.4663e-02  1.4694e-01  0:04:59  700
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   310  2.2518e-07  2.2184e-07  6.5090e-09  2.4589e-07  8.0960e-08  2.9147e-02 -1.0389e-01  1.4663e-02  1.4694e-01  0:04:55  690
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   320  3.6620e-07  2.2111e-07  1.0567e-08  2.3660e-07  9.6550e-08  2.9148e-02 -1.0388e-01  1.4661e-02  1.4694e-01  0:05:01  680
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   330  2.2500e-07  2.1847e-07  6.4680e-09  2.2630e-07  9.2611e-08  2.9150e-02 -1.0387e-01  1.4663e-02  1.4694e-01  0:04:50  670
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   340  2.4068e-07  2.1712e-07  6.5103e-09  2.1811e-07  7.7832e-08  2.9147e-02 -1.0388e-01  1.4662e-02  1.4694e-01  0:04:42  660
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   350  2.7646e-07  2.1586e-07  6.3457e-09  2.1146e-07  9.5517e-08  2.9157e-02 -1.0384e-01  1.4661e-02  1.4694e-01  0:04:29  650
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   360  2.3970e-07  2.1468e-07  6.3598e-09  2.0498e-07  7.6396e-08  2.9164e-02 -1.0380e-01  1.4661e-02  1.4693e-01  0:04:25  640
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   370  2.1285e-07  2.1348e-07  6.3384e-09  1.9520e-07  8.2898e-08  2.9152e-02 -1.0385e-01  1.4662e-02  1.4693e-01  0:04:33  630
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   380  1.9927e-07  2.1217e-07  6.2563e-09  1.8743e-07  7.9305e-08  2.9148e-02 -1.0388e-01  1.4662e-02  1.4694e-01  0:04:32  620
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   390  2.0190e-07  2.1109e-07  6.1884e-09  1.8110e-07  9.9003e-08  2.9148e-02 -1.0387e-01  1.4662e-02  1.4694e-01  0:04:26  610
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   400  2.0302e-07  2.1012e-07  6.1153e-09  1.7514e-07  1.0500e-07  2.9148e-02 -1.0387e-01  1.4662e-02  1.4694e-01  0:04:21  600
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   410  2.0769e-07  2.0927e-07  6.0622e-09  1.6952e-07  9.2571e-08  2.9148e-02 -1.0387e-01  1.4662e-02  1.4694e-01  0:04:13  590
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   420  2.2750e-07  2.0849e-07  6.0792e-09  1.6405e-07  9.9674e-08  2.9148e-02 -1.0387e-01  1.4661e-02  1.4693e-01  0:04:16  580
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   430  2.3489e-07  2.0797e-07  6.0756e-09  1.6063e-07  8.2449e-08  2.9159e-02 -1.0382e-01  1.4661e-02  1.4693e-01  0:04:01  570
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+   440  1.9756e-07  2.0718e-07  5.8790e-09  1.5379e-07  8.1765e-08  2.9148e-02 -1.0386e-01  1.4661e-02  1.4694e-01  0:04:01  560
+
+ Reversed flow on 241 faces (1.2% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   450  2.7085e-07  2.0709e-07  7.4305e-09  1.4994e-07  9.7440e-08  2.9149e-02 -1.0386e-01  1.4660e-02  1.4693e-01  0:04:05  550
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   460  1.8758e-07  2.0610e-07  5.8334e-09  1.4427e-07  6.9398e-08  2.9149e-02 -1.0386e-01  1.4661e-02  1.4694e-01  0:03:57  540
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   470  1.9935e-07  2.0560e-07  5.7830e-09  1.4002e-07  7.6682e-08  2.9147e-02 -1.0387e-01  1.4661e-02  1.4694e-01  0:03:49  530
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   480  3.0979e-07  2.0644e-07  8.2346e-09  1.4959e-07  6.6879e-08  2.9149e-02 -1.0386e-01  1.4660e-02  1.4694e-01  0:03:36  520
+
+ Reversed flow on 240 faces (1.2% area) of pressure-outlet 6.
+   490  2.2332e-07  2.0514e-07  6.0660e-09  1.3364e-07  6.4188e-08  2.9149e-02 -1.0386e-01  1.4660e-02  1.4694e-01  0:03:30  510
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   500  2.2452e-07  2.0488e-07  5.9453e-09  1.2974e-07  6.3226e-08  2.9149e-02 -1.0386e-01  1.4660e-02  1.4694e-01  0:03:28  500
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   510  2.4789e-07  2.0464e-07  5.8350e-09  1.2571e-07  6.2428e-08  2.9149e-02 -1.0386e-01  1.4660e-02  1.4694e-01  0:03:26  490
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   520  2.0703e-07  2.0440e-07  5.7622e-09  1.2163e-07  6.1865e-08  2.9150e-02 -1.0385e-01  1.4660e-02  1.4694e-01  0:03:22  480
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   530  2.0354e-07  2.0419e-07  5.6867e-09  1.1758e-07  6.0990e-08  2.9150e-02 -1.0385e-01  1.4660e-02  1.4693e-01  0:03:15  470
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   540  2.0170e-07  2.0399e-07  5.6566e-09  1.1360e-07  6.0170e-08  2.9150e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:03:10  460
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   550  1.9963e-07  2.0379e-07  5.6015e-09  1.0971e-07  5.9420e-08  2.9150e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:03:05  450
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   560  1.9297e-07  2.0363e-07  5.5637e-09  1.0587e-07  5.8975e-08  2.9151e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:03:00  440
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   570  1.8844e-07  2.0352e-07  5.4989e-09  1.0216e-07  5.7995e-08  2.9151e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:02:59  430
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   580  1.8828e-07  2.0343e-07  5.4272e-09  9.8596e-08  5.9156e-08  2.9151e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:02:54  420
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   590  1.8050e-07  2.0333e-07  5.3840e-09  9.5148e-08  5.7206e-08  2.9150e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:02:51  410
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   600  1.7754e-07  2.0328e-07  5.3309e-09  9.1788e-08  5.5849e-08  2.9150e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:02:46  400
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   610  1.9134e-07  2.0328e-07  5.3486e-09  8.8543e-08  5.6235e-08  2.9150e-02 -1.0384e-01  1.4660e-02  1.4693e-01  0:02:45  390
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   620  2.1460e-07  2.0332e-07  5.2797e-09  8.5410e-08  5.4518e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:40  380
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   630  1.7598e-07  2.0340e-07  5.2272e-09  8.2386e-08  5.3802e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:33  370
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   640  1.8101e-07  2.0350e-07  5.2045e-09  7.9456e-08  5.3115e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:29  360
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   650  1.7378e-07  2.0364e-07  5.1549e-09  7.6624e-08  5.2449e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:29  350
+
+ Reversed flow on 239 faces (1.2% area) of pressure-outlet 6.
+   660  2.5428e-07  2.0494e-07  7.6858e-09  7.4854e-08  5.2372e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:21  340
+
+ Reversed flow on 238 faces (1.1% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   670  1.6997e-07  2.0405e-07  5.3100e-09  7.1424e-08  5.1162e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:21  330
+
+ Reversed flow on 238 faces (1.1% area) of pressure-outlet 6.
+   680  1.7160e-07  2.0434e-07  5.4403e-09  6.9025e-08  5.0562e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:15  320
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   690  1.5428e-07  2.0449e-07  5.1727e-09  6.6430e-08  4.9888e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:10  310
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   700  1.5900e-07  2.0476e-07  5.1363e-09  6.3945e-08  4.9216e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:05  300
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   710  1.6217e-07  2.0514e-07  5.1251e-09  6.1522e-08  4.8562e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:02:04  290
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   720  1.5962e-07  2.0549e-07  5.0953e-09  5.9154e-08  4.7895e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:01:57  280
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   730  1.5363e-07  2.0586e-07  5.0567e-09  5.6840e-08  4.7255e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:01:56  270
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   740  1.5646e-07  2.0627e-07  5.0597e-09  5.4589e-08  4.6602e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:01:50  260
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   750  1.8162e-07  2.0673e-07  5.0418e-09  5.2360e-08  4.6709e-08  2.9155e-02 -1.0382e-01  1.4658e-02  1.4693e-01  0:01:46  250
+
+ Reversed flow on 237 faces (1.1% area) of pressure-outlet 6.
+   760  1.6836e-07  2.0720e-07  4.9761e-09  5.4931e-08  4.6332e-08  2.9155e-02 -1.0382e-01  1.4658e-02  1.4693e-01  0:01:40  240
+
+ Reversed flow on 236 faces (1.1% area) of pressure-outlet 6.
+   770  1.4069e-07  2.0775e-07  5.1860e-09  4.8295e-08  6.6708e-08  2.9153e-02 -1.0382e-01  1.4659e-02  1.4693e-01  0:01:37  230
+
+ Reversed flow on 236 faces (1.1% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   780  1.2469e-07  2.0809e-07  5.0205e-09  4.5090e-08  4.5267e-08  2.9146e-02 -1.0386e-01  1.4659e-02  1.4693e-01  0:01:35  220
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   790  1.5308e-07  2.0874e-07  5.0719e-09  4.3451e-08  4.4857e-08  2.9154e-02 -1.0382e-01  1.4658e-02  1.4693e-01  0:01:27  210
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   800  1.3663e-07  2.0944e-07  5.0558e-09  4.1700e-08  6.4948e-08  2.9153e-02 -1.0382e-01  1.4659e-02  1.4693e-01  0:01:24  200
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   810  1.2253e-07  2.0997e-07  4.9818e-09  3.8923e-08  4.9841e-08  2.9146e-02 -1.0386e-01  1.4659e-02  1.4694e-01  0:01:23  190
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   820  1.2297e-07  2.1067e-07  4.9832e-09  3.6776e-08  6.1347e-08  2.9146e-02 -1.0386e-01  1.4659e-02  1.4694e-01  0:01:17  180
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   830  1.2474e-07  2.1144e-07  4.9880e-09  3.4814e-08  4.6996e-08  2.9146e-02 -1.0386e-01  1.4659e-02  1.4693e-01  0:01:12  170
+
+ Reversed flow on 235 faces (1.0% area) of pressure-outlet 6.
+   840  1.6098e-07  2.1261e-07  5.8510e-09  3.3534e-08  5.6622e-08  2.9149e-02 -1.0384e-01  1.4658e-02  1.4693e-01  0:01:06  160
+
+ Reversed flow on 234 faces (1.0% area) of pressure-outlet 6.
+   850  1.1711e-07  2.1310e-07  5.1271e-09  3.1552e-08  5.5510e-08  2.9149e-02 -1.0384e-01  1.4659e-02  1.4694e-01  0:01:05  150
+
+ Reversed flow on 234 faces (1.0% area) of pressure-outlet 6.
+   860  1.1975e-07  2.1399e-07  5.1386e-09  2.9843e-08  4.7123e-08  2.9148e-02 -1.0385e-01  1.4659e-02  1.4693e-01  0:00:59  140
+
+ Reversed flow on 233 faces (1.0% area) of pressure-outlet 6.
+   870  1.1958e-07  2.1491e-07  5.1245e-09  2.8251e-08  4.5263e-08  2.9149e-02 -1.0385e-01  1.4659e-02  1.4693e-01  0:00:54  130
+
+ Reversed flow on 233 faces (1.0% area) of pressure-outlet 6.
+   880  1.2161e-07  2.1589e-07  5.1346e-09  2.6913e-08  3.8648e-08  2.9150e-02 -1.0384e-01  1.4658e-02  1.4693e-01  0:00:49  120
+
+ Reversed flow on 233 faces (1.0% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   890  1.1683e-07  2.1688e-07  5.1213e-09  2.5509e-08  3.7845e-08  2.9150e-02 -1.0384e-01  1.4658e-02  1.4693e-01  0:00:46  110
+
+ Reversed flow on 233 faces (1.0% area) of pressure-outlet 6.
+   900  1.7634e-07  2.1905e-07  7.8979e-09  2.4628e-08  3.7965e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:00:41  100
+
+ Reversed flow on 232 faces (1.0% area) of pressure-outlet 6.
+   910  1.0886e-07  2.1888e-07  5.2634e-09  2.2753e-08  3.7440e-08  2.9150e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:00:37   90
+
+ Reversed flow on 232 faces (1.0% area) of pressure-outlet 6.
+   920  1.2304e-07  2.1996e-07  5.2774e-09  2.1437e-08  3.6265e-08  2.9151e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:00:33   80
+
+ Reversed flow on 231 faces (0.9% area) of pressure-outlet 6.
+   930  1.2373e-07  2.2097e-07  5.2223e-09  1.9913e-08  3.5558e-08  2.9151e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:00:29   70
+
+ Reversed flow on 231 faces (0.9% area) of pressure-outlet 6.
+   940  1.1440e-07  2.2204e-07  5.1847e-09  1.8452e-08  3.4964e-08  2.9151e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:00:25   60
+
+ Reversed flow on 231 faces (0.9% area) of pressure-outlet 6.
+   950  1.0187e-07  2.2313e-07  5.1500e-09  1.7002e-08  3.4435e-08  2.9151e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:00:20   50
+
+ Reversed flow on 231 faces (0.9% area) of pressure-outlet 6.
+   960  9.7923e-08  2.2431e-07  5.6040e-09  1.5680e-08  3.4237e-08  2.9151e-02 -1.0384e-01  1.4659e-02  1.4693e-01  0:00:16   40
+
+ Reversed flow on 230 faces (0.9% area) of pressure-outlet 6.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   970  9.6999e-06  2.8945e-07  5.5857e-08  5.4188e-07  2.2474e-06  2.9106e-02 -1.0424e-01  1.4678e-02  1.4653e-01  0:00:11   30
+   980  1.3097e-06  2.5821e-07  1.7921e-08  4.9025e-07  1.0124e-07  2.9172e-02 -1.0396e-01  1.4673e-02  1.4696e-01  0:00:08   20
+   990  4.3304e-07  2.7367e-07  1.8904e-08  4.7665e-07  6.9745e-08  2.9162e-02 -1.0401e-01  1.4673e-02  1.4696e-01  0:00:04   10
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+  1000  2.3264e-07  2.8252e-07  1.9821e-08  4.6457e-07  6.0822e-08  2.9160e-02 -1.0403e-01  1.4673e-02  1.4696e-01  0:00:00    0
+
+> /file/stop-transcript
+Transcript Stop Time:  01:12:52, 15 Apr 2026 GMT Summer Time 
+Total Transcript Time: 6 Minute 55 Second.

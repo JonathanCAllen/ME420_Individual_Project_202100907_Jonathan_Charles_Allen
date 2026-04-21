@@ -1,0 +1,62 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.461751e-06
+	3		1.612263e-06
+        Stabilizing ads-0 to enhance linear solver robustness.
+	4		1.094126e-06
+	5		2.924100e-08
+	6		7.341826e-07
+	7		5.596836e-07
+	8		4.475487e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	9		3.716888e-07
+	10		1.078281e-08
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  3.0408e-02  1.6538e-05  1.2093e-05  9.5932e-03  1.0344e-01  1.8446e-02 -6.3091e-01  1.7802e-01  5.1736e-01  0:02:41  990
+    20  1.1406e-02  1.4011e-05  8.7597e-06  9.2630e-03  1.0438e-03  7.1781e-02 -7.3384e-01  1.8441e-01  3.9867e-01  0:03:15  980
+    30  1.0265e-02  1.5087e-05  9.0280e-06  1.5042e-02  1.0397e-03  5.3196e-02 -6.0352e-01  1.9329e-01  3.7227e-01  0:03:09  970
+    40  7.3408e-03  1.1422e-05  6.3367e-06  1.8775e-02  9.9382e-04  5.8065e-02 -6.9829e-01  1.2076e-01  4.3290e-01  0:03:00  960
+    50  6.6910e-03  1.4076e-05  7.9691e-06  1.5217e-02  7.6160e-04 -1.0065e-01 -3.8710e-01  3.0323e-01  2.4115e-01  0:03:01  950
+    60  3.7306e-03  8.8992e-06  3.6073e-06  1.5543e-02  9.0875e-04  2.1882e-02 -9.1956e-01  1.4819e-01  4.2448e-01  0:03:11  940
+    70  7.1119e-03  1.1186e-05  5.2395e-06  1.2776e-02  6.4687e-04 -8.7200e-03 -1.5591e-01  1.9871e-01  2.8256e-01  0:02:56  930
+    80  6.1468e-03  1.2426e-05  6.8877e-06  8.2205e-03  6.9118e-04 -1.7467e-02 -2.1763e-01  1.9671e-01  3.7038e-01  0:02:58  920
+    90  4.7104e-03  1.1520e-05  5.5591e-06  1.6128e-02  5.9476e-04  6.5699e-02 -3.9076e-01  9.1093e-02  3.7980e-01  0:02:57  910
+   100  3.5426e-03  7.8941e-06  3.3289e-06  7.4920e-03  5.6947e-04  5.9189e-02 -2.5503e-01  8.9037e-02  3.6038e-01  0:02:53  900
+   110  2.6830e-03  5.2105e-06  2.3144e-06  4.9814e-03  1.9220e-04  7.8187e-02 -1.0406e+00  4.4703e-02  4.5011e-01  0:03:19  890
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   120  1.1567e-03  1.9316e-06  6.0811e-07  1.7908e-03  4.8546e-05  7.7657e-02 -1.1471e+00  3.3747e-02  4.7619e-01  0:02:23  880
+   130  4.9451e-04  5.4099e-07  1.8205e-07  6.7930e-04  1.3168e-05  7.9732e-02 -1.1336e+00  3.3225e-02  4.7394e-01  0:01:53  870
+!  130 solution is converged
+
+> /file/stop-transcript

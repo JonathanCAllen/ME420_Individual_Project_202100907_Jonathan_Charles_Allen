@@ -1,0 +1,54 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.369442e-06
+	3		1.510250e-06
+	4		1.008054e-06
+	5		7.714737e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	6		5.402519e-07
+	7		1.600736e-08
+	8		3.939596e-07
+	9		3.198477e-07
+	10		2.875549e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  3.3382e-02  2.8483e-05  1.2401e-04  1.1103e-01  1.3754e-01  5.9724e-02 -5.9583e-01  7.1275e-02  5.3580e-01  0:02:19  990
+    20  1.3135e-03  1.6364e-05  1.1343e-05  8.5050e-03  6.1176e-04  4.9278e-02  1.2873e-01  8.5146e-02  3.1446e-01  0:03:03  980
+    30  5.3991e-04  1.9770e-05  1.1684e-05  1.3977e-02  5.7249e-04  7.1385e-02 -1.6661e-01  5.2433e-02  3.1556e-01  0:03:11  970
+    40  5.0131e-04  1.5553e-05  8.7500e-06  8.6040e-03  1.0232e-03 -7.8506e-02 -1.5088e-01  2.1164e-01  2.7268e-01  0:03:10  960
+    50  3.4409e-04  9.9575e-06  5.4372e-06  7.2115e-03  8.7643e-04  5.9507e-02 -6.5133e-01  5.0917e-02  4.0975e-01  0:02:57  950
+    60  8.2114e-05  2.7913e-06  6.5478e-07  2.7022e-03  3.3987e-04  8.2143e-02 -6.3152e-01  2.8529e-02  4.0357e-01  0:03:01  940
+    70  6.0880e-05  1.6723e-06  6.0477e-07  1.2929e-03  5.6052e-05  6.3058e-02 -9.0030e-01  2.1705e-02  4.1955e-01  0:02:55  930
+    80  3.1664e-05  5.8647e-07  1.7606e-07  6.5548e-04  1.6639e-05  6.8040e-02 -8.7858e-01  2.0135e-02  4.2422e-01  0:02:21  920
+!   80 solution is converged
+
+> /file/stop-transcript

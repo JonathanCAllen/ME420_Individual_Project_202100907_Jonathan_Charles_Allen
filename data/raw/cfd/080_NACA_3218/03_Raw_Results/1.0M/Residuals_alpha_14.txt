@@ -1,0 +1,56 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.416791e-06
+	3		1.420707e-06
+	4		9.291077e-07
+	5		7.647054e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	6		5.263205e-07
+	7		1.547628e-08
+	8		3.963949e-07
+	9		3.210675e-07
+	10		2.689562e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  5.5352e-02  2.6299e-05  1.1841e-04  3.8521e-01  1.6438e-01  4.2270e-02  1.6077e+00  6.1592e-02  7.2114e-01  0:02:12  990
+    20  1.7453e-03  2.7469e-05  1.6553e-05  7.3960e-03  8.7745e-04  1.0227e-01  2.0882e-01  2.3262e-01  3.0654e-01  0:02:46  980
+    30  7.8068e-04  2.3840e-05  1.3581e-05  1.5482e-02  5.6966e-04  4.7201e-03  5.2023e-01  1.1020e-01  2.7574e-01  0:02:57  970
+    40  5.6323e-04  1.9509e-05  1.0995e-05  1.1392e-02  5.8696e-04  1.7219e-02  4.9394e-01  1.2826e-01  2.8390e-01  0:02:56  960
+    50  4.7193e-04  1.6808e-05  9.2750e-06  1.1103e-02  7.6506e-04  2.4332e-02  1.0706e+00  9.7235e-02  3.2627e-01  0:02:50  950
+    60  2.2338e-04  7.5059e-06  2.7414e-06  4.8099e-03  3.8727e-04 -1.9303e-02  8.8277e-01  5.8728e-02  3.6874e-01  0:02:57  940
+    70  1.0060e-04  2.8806e-06  1.0986e-06  2.3919e-03  1.4191e-04  5.6914e-03  1.4162e+00  4.2130e-02  3.8055e-01  0:03:13  930
+    80  5.2286e-05  1.0877e-06  3.4571e-07  1.1915e-03  1.8537e-05  2.1612e-03  1.4050e+00  3.8409e-02  3.9075e-01  0:02:28  920
+    90  3.0386e-05  5.3436e-07  1.9668e-07  1.0500e-03  1.8815e-05 -2.0613e-03  1.3458e+00  4.0479e-02  3.8612e-01  0:02:37  910
+   100  1.8565e-05  3.3861e-07  9.0022e-08  9.1066e-04  6.4366e-06 -3.4758e-03  1.3159e+00  4.2148e-02  3.8283e-01  0:02:26  900
+!  100 solution is converged
+
+> /file/stop-transcript

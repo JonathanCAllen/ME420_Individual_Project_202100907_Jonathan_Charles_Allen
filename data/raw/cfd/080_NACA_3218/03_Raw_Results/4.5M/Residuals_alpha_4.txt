@@ -1,0 +1,58 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.509656e-06
+	3		1.475598e-06
+	4		9.623264e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	5		6.869839e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	6		2.044304e-08
+	7		2.770353e-08
+        Stabilizing ads-0 to enhance linear solver robustness.
+	8		3.527010e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	9		1.147145e-08
+        Stabilizing ads-0 to enhance linear solver robustness.
+	10		1.227309e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+
+ Reversed flow on 308 faces (7.9% area) of pressure-outlet 6.
+    10  9.2436e-02  3.1861e-04  2.1970e-04  3.4925e-01  2.3647e-01 -4.3701e-01 -1.4080e+00 -4.6083e-01  2.4123e+01  0:02:44  990
+    20  7.3840e-03  1.8099e-05  1.0485e-05  7.6201e-02  4.6731e-02 -1.1918e-01  1.6893e-01  7.9254e-03  4.2667e+00  0:02:33  980
+    30  7.6097e-04  8.3905e-07  2.7238e-07  1.9296e-05  2.1758e-03  3.5764e-03  5.3420e-01  1.0627e-02  9.8009e-01  0:04:13  970
+        Negative k in 177 cells after linear solve.
+    40  1.4902e-04  6.8008e-07  2.4475e-07  8.3513e-05  1.1499e-03  2.3432e-02  6.3901e-01  1.1659e-02  9.9922e-01  0:05:42  960
+    50  4.1498e-05  3.4140e-07  4.7965e-08  4.1901e-05  3.6250e-04  2.6516e-02  6.6631e-01  1.1647e-02  1.0245e+00  0:03:08  950
+!   50 solution is converged
+
+> /file/stop-transcript

@@ -1,0 +1,88 @@
+Transcript Start Time:  16:37:57, 15 Apr 2026 GMT Summer Time 
+Current Directory: "C:\Users\Public\080_NACA_3218\02_Automation"
+
+Build Time: Nov 26 2024 13:23:52 EST  Build Id: 10210 
+Executable Path: C:/PROGRA~1/ANSYSI~1/v251/fluent/ntbin/win64/fluent.exe
+
+----------------------------------------------------------------------------------
+ID    Hostname        Core  O.S.         PID     Vendor                          
+----------------------------------------------------------------------------------
+n5    CML-JWR411X-CC  6/20  Windows-x64  141436  Intel(R) Core(TM) i5-14500      
+n4    CML-JWR411X-CC  5/20  Windows-x64  134420  Intel(R) Core(TM) i5-14500      
+n3    CML-JWR411X-CC  4/20  Windows-x64  139748  Intel(R) Core(TM) i5-14500      
+n2    CML-JWR411X-CC  3/20  Windows-x64  143968  Intel(R) Core(TM) i5-14500      
+n1    CML-JWR411X-CC  2/20  Windows-x64  144520  Intel(R) Core(TM) i5-14500      
+n0*   CML-JWR411X-CC  1/20  Windows-x64  137532  Intel(R) Core(TM) i5-14500      
+host  CML-JWR411X-CC        Windows-x64  143256  Intel(R) Core(TM) i5-14500      
+
+MPI Option Selected: intel
+Selected system interconnect: default
+----------------------------------------------------------------------------------
+
+Cortex Process ID: 140284 
+License Server Path: 1055@ansys.license.strath.ac.uk 
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.416791e-06
+	3		1.420707e-06
+	4		9.291077e-07
+	5		7.647054e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	6		5.263205e-07
+	7		1.547628e-08
+	8		3.963949e-07
+	9		3.210675e-07
+	10		2.689562e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  3.9955e-02  2.2140e-05  1.2419e-04  1.1927e-01  1.6255e-01  2.9629e-02  1.4415e+00  6.6716e-02  3.0532e-01  0:02:03  990
+    20  1.4392e-03  1.5216e-05  9.6825e-06  5.9918e-03  1.2630e-04  6.9244e-02  2.2082e-01  2.0801e-01  1.4056e-01  0:02:49  980
+    30  9.2780e-04  1.9753e-05  8.4281e-06  9.1323e-03  1.6184e-04  7.0028e-02  2.4587e-01  2.0704e-01  1.2976e-01  0:02:50  970
+    40  6.1042e-04  1.7364e-05  8.8851e-06  1.4797e-02  1.3196e-04  2.5571e-02  9.7028e-01  1.0561e-01  1.7013e-01  0:02:50  960
+    50  4.2353e-04  1.3789e-05  7.8943e-06  9.4586e-03  1.2370e-04  6.4391e-03  4.8170e-01  1.1539e-01  1.6470e-01  0:03:31  950
+    60  3.6830e-04  1.0745e-05  5.6443e-06  8.4353e-03  1.9911e-04  4.6977e-02  1.1345e+00  1.2909e-01  1.9404e-01  0:02:57  940
+    70  2.7447e-04  8.0087e-06  3.0878e-06  1.3459e-02  1.8790e-04  1.0354e-01  8.4572e-01  1.9966e-01  1.7398e-01  0:02:56  930
+    80  2.1500e-04  6.6987e-06  3.3138e-06  6.3291e-03  1.6511e-04  8.2724e-03  6.0580e-01  1.1216e-01  1.8691e-01  0:02:58  920
+    90  1.4969e-04  4.4340e-06  1.8135e-06  5.7357e-03  7.5961e-05  1.0007e-03  1.2931e+00  5.4345e-02  2.1500e-01  0:02:49  910
+   100  9.0785e-05  1.7701e-06  5.3210e-07  2.0912e-03  1.6254e-05  5.1872e-03  1.4303e+00  4.0243e-02  2.3134e-01  0:02:35  900
+   110  7.4226e-05  1.4031e-06  5.6396e-07  3.3568e-03  1.3180e-05 -9.7415e-03  1.2211e+00  4.5282e-02  2.2341e-01  0:02:43  890
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   120  5.7578e-05  1.0608e-06  2.7232e-07  2.7517e-03  5.7746e-06 -1.3575e-02  1.1050e+00  5.1682e-02  2.1557e-01  0:02:32  880
+   130  4.6372e-05  8.3751e-07  3.2538e-07  1.8098e-03  8.5443e-06 -3.4453e-03  1.1956e+00  5.4867e-02  2.1760e-01  0:02:28  870
+   140  3.6984e-05  6.1309e-07  2.1411e-07  1.1101e-03  6.9748e-06  9.8511e-04  1.2923e+00  5.0521e-02  2.2304e-01  0:02:28  860
+   150  2.0076e-05  3.4915e-07  1.2206e-07  7.6591e-04  2.4288e-06 -1.0465e-03  1.2814e+00  4.9004e-02  2.2393e-01  0:02:28  850
+!  150 solution is converged
+
+> /file/stop-transcript
+Transcript Stop Time:  16:38:27, 15 Apr 2026 GMT Summer Time 
+Total Transcript Time: 0 Minute 29 Second.

@@ -1,0 +1,910 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		3.978364e-06
+	3		1.547102e-06
+	4		8.400973e-07
+	5		5.139442e-07
+	6		3.509594e-07
+	7		2.656323e-07
+	8		2.291386e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	9		1.857484e-07
+	10		1.148452e-08
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    10  2.6963e-01  4.1573e-04  6.0995e-04  1.9656e-01  2.1740e-01 -2.4552e-01 -1.9942e-01 -1.0574e-01  3.9376e+01  0:06:38  990
+    20  2.3388e-02  1.6574e-05  1.0745e-05  9.0426e-02  1.0563e-01  1.4181e-01  8.7853e-01  6.5497e-02  5.7755e+00  0:03:46  980
+    30  4.7514e-03  4.4402e-06  1.6719e-06  2.4859e-04  8.8562e-03  2.2716e-01  8.2883e-01  8.2922e-02  2.0276e+00  0:03:56  970
+    40  1.7772e-03  7.6330e-07  3.9424e-07  3.3564e-05  1.4720e-03  5.7530e-02  3.8946e-03  1.8701e-02  1.5281e+00  0:04:39  960
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    50  1.7790e-04  6.3667e-07  2.1743e-07  1.4515e-04  7.4359e-04  6.6817e-02  1.9064e-01  8.3750e-03  1.3894e+00  0:11:11  950
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    60  5.5087e-05  1.3364e-07  2.8087e-08  5.0039e-05  2.2701e-04  6.5513e-02  1.8719e-01  8.4710e-03  1.3825e+00  0:06:04  940
+    70  1.7444e-05  4.0426e-08  9.0212e-09  1.7879e-05  4.3245e-05  6.4744e-02  1.8302e-01  8.4968e-03  1.3831e+00  0:04:05  930
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    80  5.5618e-06  1.1155e-08  1.1690e-09  6.5909e-06  1.7234e-05  6.4691e-02  1.8261e-01  8.5115e-03  1.3783e+00  0:06:03  920
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    90  2.1176e-06  4.1824e-09  5.3622e-10  2.2464e-06  8.9087e-06  6.4715e-02  1.8270e-01  8.5177e-03  1.3753e+00  0:06:49  910
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   100  8.0017e-07  1.4312e-09  2.0389e-10  8.4382e-07  5.2976e-06  6.4724e-02  1.8275e-01  8.5198e-03  1.3739e+00  0:06:52  900
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   110  3.3747e-07  5.4333e-10  6.4266e-11  3.7802e-07  3.7164e-06  6.4726e-02  1.8276e-01  8.5201e-03  1.3734e+00  0:06:22  890
+        Stabilizing pressure coupled to enhance linear solver robustness.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   120  1.9671e-07  2.6777e-10  3.6568e-11  2.0754e-07  2.6139e-06  6.4726e-02  1.8276e-01  8.5197e-03  1.3733e+00  0:06:15  880
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   130  1.1917e-07  1.5606e-10  2.4683e-11  1.2737e-07  1.7559e-06  6.4727e-02  1.8276e-01  8.5192e-03  1.3733e+00  0:06:35  870
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   140  7.5161e-08  1.0005e-10  1.7779e-11  8.2681e-08  1.1432e-06  6.4726e-02  1.8276e-01  8.5188e-03  1.3733e+00  0:06:12  860
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   150  4.9732e-08  6.6262e-11  1.2015e-11  5.3555e-08  6.7045e-07  6.4726e-02  1.8276e-01  8.5185e-03  1.3733e+00  0:06:38  850
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   160  3.5303e-08  4.3835e-11  7.8357e-12  3.5430e-08  3.8926e-07  6.4726e-02  1.8276e-01  8.5182e-03  1.3733e+00  0:06:54  840
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   170  2.4464e-08  2.8199e-11  4.9197e-12  2.1674e-08  2.0774e-07  6.4726e-02  1.8276e-01  8.5181e-03  1.3733e+00  0:06:03  830
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   180  1.6001e-08  1.7570e-11  2.9889e-12  1.3135e-08  1.0819e-07  6.4726e-02  1.8276e-01  8.5180e-03  1.3733e+00  0:06:36  820
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   190  1.0221e-08  1.0606e-11  1.7897e-12  7.6726e-09  5.4230e-08  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:06:14  810
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   200  6.3557e-09  6.1294e-12  1.0662e-12  4.2527e-09  2.5807e-08  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:06:47  800
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   210  3.8474e-09  3.3900e-12  6.3971e-13  2.2279e-09  1.1752e-08  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:05:02  790
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   220  2.2990e-09  1.8057e-12  3.8538e-13  1.0983e-09  4.8061e-09  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:17  780
+        Stabilizing pressure coupled to enhance linear solver robustness.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   230  1.3161e-09  9.2145e-13  2.2166e-13  5.1685e-10  1.8275e-09  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:25  770
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   240  7.3000e-10  4.6181e-13  1.2208e-13  2.3578e-10  6.7946e-10  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:09  760
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   250  3.9498e-10  2.3012e-13  6.7501e-14  1.0433e-10  2.2288e-10  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:19  750
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   260  2.0990e-10  1.1748e-13  3.6577e-14  4.7668e-11  9.1002e-11  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:29  740
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   270  1.1073e-10  6.2844e-14  1.9638e-14  2.3466e-11  4.8493e-11  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:30  730
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   280  5.7992e-11  3.4326e-14  1.0801e-14  1.1939e-11  2.3696e-11  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:25  720
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   290  2.9564e-11  1.8991e-14  5.6070e-15  6.3515e-12  1.2047e-11  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:14  710
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   300  1.5034e-11  1.0630e-14  2.9137e-15  3.4577e-12  6.4093e-12  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:26  700
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   310  7.6487e-12  6.0527e-15  1.5132e-15  1.9366e-12  3.4854e-12  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:53  690
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   320  3.8683e-12  3.4837e-15  7.7398e-16  1.1234e-12  2.0957e-12  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:33  680
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   330  1.9919e-12  2.0357e-15  4.1369e-16  6.5275e-13  1.0735e-12  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:43  670
+        Stabilizing pressure coupled to enhance linear solver robustness.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   340  1.0412e-12  1.1964e-15  2.2004e-16  3.8370e-13  6.0179e-13  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:36  660
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   350  5.5741e-13  7.0728e-16  1.1915e-16  2.2613e-13  3.4962e-13  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:58  650
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   360  3.0941e-13  4.2011e-16  6.5593e-17  1.3352e-13  2.0660e-13  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:37  640
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   370  1.7995e-13  2.5109e-16  3.6413e-17  7.9070e-14  1.2315e-13  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:51  630
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   380  1.1203e-13  1.5201e-16  2.0361e-17  4.6969e-14  7.3382e-14  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:39  620
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   390  7.6491e-14  9.3806e-17  1.1585e-17  2.7969e-14  4.3990e-14  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:44  610
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   400  5.7230e-14  5.9639e-17  6.7395e-18  1.6687e-14  2.6266e-14  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:39  600
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   410  4.6664e-14  3.9389e-17  4.0881e-18  9.9705e-15  1.5543e-14  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:06  590
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   420  4.0890e-14  2.7414e-17  2.6526e-18  5.9832e-15  9.3218e-15  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:04:14  580
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   430  3.7696e-14  2.0428e-17  1.8797e-18  3.6333e-15  5.9502e-15  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:03:41  570
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   440  3.5169e-14  1.6217e-17  1.4648e-18  2.1952e-15  3.6500e-15  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:03:45  560
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   450  3.4386e-14  1.3801e-17  1.2609e-18  1.3327e-15  1.8698e-15  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:03:15  550
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   460  3.2335e-14  1.2290e-17  1.1257e-18  8.3501e-16  1.2088e-15  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:03:17  540
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   470  3.1825e-14  1.1480e-17  1.0467e-18  5.4902e-16  8.1761e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:03:15  530
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   480  3.1261e-14  1.0859e-17  9.9642e-19  3.7572e-16  5.5085e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:59  520
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   490  3.0320e-14  1.0631e-17  9.6114e-19  2.8422e-16  3.8881e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:35  510
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   500  3.1043e-14  1.0462e-17  9.3522e-19  2.2256e-16  2.9603e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:57  500
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   510  3.0051e-14  1.0367e-17  9.1943e-19  1.9037e-16  2.6909e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:53  490
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   520  3.0039e-14  1.0246e-17  9.0871e-19  1.6688e-16  2.3407e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:35  480
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   530  3.0475e-14  1.0206e-17  9.2546e-19  1.5847e-16  2.3900e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:06  470
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   540  3.0861e-14  1.0125e-17  9.0323e-19  1.5152e-16  2.3017e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:14  460
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   550  2.9868e-14  1.0144e-17  8.9425e-19  1.5551e-16  2.2311e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:49  450
+        Stabilizing pressure coupled to enhance linear solver robustness.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   560  3.0122e-14  1.0127e-17  9.1810e-19  1.4138e-16  2.1747e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:20  440
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   570  3.1085e-14  1.0109e-17  9.1759e-19  1.4282e-16  2.0804e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:46  430
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   580  3.1259e-14  1.0157e-17  9.1676e-19  1.4026e-16  2.2317e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:44  420
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   590  3.0707e-14  1.0141e-17  9.1274e-19  1.4635e-16  2.5451e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:00  410
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   600  3.0877e-14  1.0062e-17  9.1815e-19  1.4972e-16  2.2498e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:16  400
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   610  3.0657e-14  1.0247e-17  9.0193e-19  1.4473e-16  2.1549e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:16  390
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   620  3.0715e-14  1.0112e-17  9.1384e-19  1.4569e-16  2.0110e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:52  380
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   630  2.9774e-14  1.0101e-17  9.0130e-19  1.3436e-16  2.2445e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:09  370
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   640  3.1666e-14  1.0057e-17  9.0583e-19  1.3742e-16  2.1966e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:02:04  360
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   650  3.0382e-14  1.0213e-17  9.2030e-19  1.3494e-16  2.2404e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:54  350
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   660  3.0689e-14  1.0066e-17  9.1315e-19  1.3958e-16  2.4127e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:45  340
+        Stabilizing pressure coupled to enhance linear solver robustness.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   670  3.0256e-14  1.0226e-17  9.1300e-19  1.4204e-16  2.0560e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:28  330
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   680  3.1799e-14  1.0051e-17  9.3655e-19  1.4480e-16  2.6914e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:34  320
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   690  3.0469e-14  1.0155e-17  9.0450e-19  1.4041e-16  2.2777e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:25  310
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   700  3.0118e-14  1.0150e-17  9.2583e-19  1.4039e-16  2.0904e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:30  300
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   710  3.1836e-14  1.0002e-17  9.1387e-19  1.4597e-16  2.0807e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:43  290
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   720  3.1047e-14  1.0133e-17  9.2582e-19  1.4372e-16  2.3223e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:19  280
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   730  3.0302e-14  1.0163e-17  9.1027e-19  1.4126e-16  2.1482e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:34  270
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   740  3.1156e-14  1.0111e-17  9.2200e-19  1.4319e-16  2.1701e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:33  260
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   750  3.0340e-14  1.0101e-17  8.9937e-19  1.3678e-16  2.0908e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:22  250
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   760  3.0384e-14  1.0141e-17  9.0027e-19  1.3871e-16  2.1695e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:10  240
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   770  3.0997e-14  1.0114e-17  8.9922e-19  1.4139e-16  2.3834e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:57  230
+        Stabilizing pressure coupled to enhance linear solver robustness.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   780  3.1206e-14  1.0146e-17  9.0553e-19  1.3835e-16  2.1341e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:13  220
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   790  3.1243e-14  1.0114e-17  9.0837e-19  1.4263e-16  2.1323e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:10  210
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   800  3.0431e-14  1.0066e-17  9.2164e-19  1.4429e-16  2.0369e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:01:04  200
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   810  3.0324e-14  1.0180e-17  8.9987e-19  1.4486e-16  2.2647e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:57  190
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   820  3.0566e-14  1.0160e-17  9.0352e-19  1.5080e-16  2.3045e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:52  180
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   830  3.0687e-14  1.0032e-17  9.0464e-19  1.4760e-16  2.2610e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:56  170
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   840  3.0170e-14  1.0073e-17  9.0242e-19  1.4414e-16  2.3030e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:48  160
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   850  3.0358e-14  1.0159e-17  9.0515e-19  1.4194e-16  2.1559e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:49  150
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   860  3.0342e-14  1.0183e-17  9.3443e-19  1.4252e-16  2.0421e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:38  140
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   870  3.0610e-14  1.0085e-17  9.4245e-19  1.4067e-16  2.0506e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:35  130
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   880  3.0369e-14  1.0185e-17  9.5109e-19  1.3718e-16  2.3013e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:37  120
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   890  3.0001e-14  1.0169e-17  9.1775e-19  1.4771e-16  2.1677e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:34  110
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   900  3.0430e-14  1.0134e-17  8.9923e-19  1.3684e-16  2.1991e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:33  100
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   910  3.1574e-14  1.0067e-17  9.1076e-19  1.4215e-16  2.3581e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:31   90
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   920  3.0353e-14  1.0155e-17  9.1541e-19  1.4083e-16  2.2482e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:26   80
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   930  3.0712e-14  1.0056e-17  9.1992e-19  1.4496e-16  2.2450e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:19   70
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   940  2.9982e-14  1.0268e-17  9.1140e-19  1.4128e-16  2.5276e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:18   60
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   950  3.1735e-14  1.0141e-17  9.0537e-19  1.3934e-16  2.2349e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:15   50
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   960  3.0865e-14  1.0102e-17  9.2019e-19  1.4099e-16  2.1382e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:12   40
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   970  3.0218e-14  1.0148e-17  8.9970e-19  1.3881e-16  2.2425e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:09   30
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   980  3.0638e-14  1.0079e-17  9.0331e-19  1.4674e-16  2.0277e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:06   20
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   990  2.9625e-14  1.0150e-17  8.9520e-19  1.3826e-16  2.0628e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:03   10
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+  1000  2.9891e-14  1.0136e-17  9.0352e-19  1.3648e-16  2.2029e-16  6.4726e-02  1.8276e-01  8.5179e-03  1.3733e+00  0:00:00    0
+
+> /file/stop-transcript

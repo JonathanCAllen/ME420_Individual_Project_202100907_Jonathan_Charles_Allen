@@ -1,0 +1,77 @@
+Transcript Start Time:  16:24:57, 15 Apr 2026 GMT Summer Time 
+Current Directory: "C:\Users\Public\080_NACA_3218\02_Automation"
+
+Build Time: Nov 26 2024 13:23:52 EST  Build Id: 10210 
+Executable Path: C:/PROGRA~1/ANSYSI~1/v251/fluent/ntbin/win64/fluent.exe
+
+----------------------------------------------------------------------------------
+ID    Hostname        Core  O.S.         PID     Vendor                          
+----------------------------------------------------------------------------------
+n5    CML-JWR411X-CC  6/20  Windows-x64  145576  Intel(R) Core(TM) i5-14500      
+n4    CML-JWR411X-CC  5/20  Windows-x64  140952  Intel(R) Core(TM) i5-14500      
+n3    CML-JWR411X-CC  4/20  Windows-x64  140096  Intel(R) Core(TM) i5-14500      
+n2    CML-JWR411X-CC  3/20  Windows-x64  145208  Intel(R) Core(TM) i5-14500      
+n1    CML-JWR411X-CC  2/20  Windows-x64  142060  Intel(R) Core(TM) i5-14500      
+n0*   CML-JWR411X-CC  1/20  Windows-x64  134104  Intel(R) Core(TM) i5-14500      
+host  CML-JWR411X-CC        Windows-x64  141532  Intel(R) Core(TM) i5-14500      
+
+MPI Option Selected: intel
+Selected system interconnect: default
+----------------------------------------------------------------------------------
+
+Cortex Process ID: 140936 
+License Server Path: 1055@ansys.license.strath.ac.uk 
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.627347e-06
+	3		1.411680e-06
+        Stabilizing ads-0 to enhance linear solver robustness.
+	4		1.011828e-06
+	5		2.835783e-08
+	6		7.195672e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	7		5.282870e-07
+	8		1.568057e-08
+	9		4.086181e-07
+	10		3.307729e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  6.5067e-02  2.2107e-05  1.8061e-04  9.3481e-03  1.6448e-01  1.7040e-03  3.0459e-01  1.8428e-02  1.3835e-01  0:02:31  990
+    20  1.9195e-03  5.2766e-06  8.5337e-06  9.1173e-04  9.5096e-05  4.2931e-02  2.5816e-01  3.7351e-02  1.2982e-01  0:03:16  980
+    30  3.3368e-04  7.1794e-06  3.6193e-06  5.7785e-03  1.7176e-04  1.0748e-03  6.0211e-02  2.6810e-02  1.6101e-01  0:03:14  970
+    40  6.7589e-05  2.2509e-06  9.6799e-07  4.3766e-03  1.0221e-04 -1.0740e-02  1.4564e-01  1.6864e-02  1.3552e-01  0:03:22  960
+    50  1.5930e-05  4.4497e-07  1.8164e-07  2.3088e-05  1.6772e-05  2.8351e-02  4.4395e-01  1.5245e-02  1.3678e-01  0:04:43  950
+!   50 solution is converged
+
+> /file/stop-transcript
+Transcript Stop Time:  16:25:10, 15 Apr 2026 GMT Summer Time 
+Total Transcript Time: 0 Minute 13 Second.

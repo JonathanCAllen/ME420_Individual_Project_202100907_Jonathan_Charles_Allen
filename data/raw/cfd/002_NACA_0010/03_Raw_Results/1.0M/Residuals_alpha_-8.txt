@@ -1,0 +1,212 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+        Stabilizing ads-0 to enhance linear solver robustness.
+	1		1.000000e+00
+        Stabilizing ads-0 to enhance linear solver robustness.
+	2		7.861723e-08
+        Stabilizing ads-0 to enhance linear solver robustness.
+	3		6.493835e-07
+        Stabilizing ads-0 to enhance linear solver robustness.
+	4		7.935757e-08
+	5		1.185051e-07
+	6		5.456770e-07
+	7		4.571358e-07
+	8		3.880539e-07
+	9		3.383118e-07
+	10		3.105128e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  4.0510e-02  1.6727e-04  2.7293e-04  3.6239e-01  4.0916e-01 -1.5062e-01  8.0423e-01 -8.0807e-02  5.0278e+00  0:01:56  990
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    20  2.8098e-03  1.5949e-05  1.0085e-05  2.2705e-01  1.6255e-02 -1.9793e-01 -1.2826e+00  8.9822e-02  1.2935e+00  0:03:21  980
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    30  5.0748e-04  1.3179e-05  6.7592e-06  1.7638e-02  1.0193e-03 -1.8978e-01 -8.0900e-01  1.7276e-01  3.6468e-01  0:04:05  970
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    40  6.3727e-04  1.3760e-05  4.4613e-06  1.3591e-02  7.7327e-04 -3.6227e-02 -2.5303e-01  9.3989e-02  2.2919e-01  0:04:05  960
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    50  2.2111e-04  1.3101e-05  6.5498e-06  6.2888e-03  1.0908e-03 -5.8692e-02 -6.2818e-02  6.7150e-02  2.5517e-01  0:03:16  950
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    60  8.8493e-05  4.1190e-06  1.6078e-06  3.5505e-03  5.7149e-04  1.4755e-02 -7.6656e-01  3.3916e-02  5.1018e-01  0:05:05  940
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    70  1.9779e-04  8.2359e-06  3.9054e-06  6.2481e-03  6.5990e-04 -2.5115e-02 -3.4585e-01  8.0266e-02  3.8376e-01  0:05:43  930
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    80  1.1616e-04  6.4007e-06  2.8826e-06  8.9709e-03  7.7267e-04 -1.2025e-02 -6.4826e-01  1.2236e-01  2.8793e-01  0:06:03  920
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+    90  3.5337e-04  2.2827e-05  7.4852e-06  3.8177e-03  8.6046e-04 -2.3777e-01 -1.5135e-01  1.4236e-01  2.5981e-01  0:03:48  910
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   100  1.3165e-04  4.7263e-06  2.0148e-06  3.6657e-03  4.7632e-04  1.0323e-02 -7.4647e-01  2.2162e-02  4.7459e-01  0:04:39  900
+        Stabilizing pressure coupled to enhance linear solver robustness.
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   110  3.7882e-05  1.1634e-06  2.2565e-07  3.8934e-04  6.6010e-05  6.0514e-03 -8.3908e-01  1.5548e-02  5.4987e-01  0:02:33  890
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   120  1.4823e-05  2.8084e-07  5.8206e-08  1.1617e-04  1.2806e-05  6.9382e-03 -8.3554e-01  1.5346e-02  5.5345e-01  0:01:44  880
+   130  4.6639e-06  5.4064e-08  1.1646e-08  4.2814e-05  5.1637e-06  7.0553e-03 -8.3507e-01  1.5404e-02  5.5299e-01  0:01:36  870
+   140  1.1279e-06  1.3341e-08  2.9596e-09  2.3320e-05  4.4358e-06  7.0477e-03 -8.3525e-01  1.5373e-02  5.5295e-01  0:01:49  860
+   150  4.3262e-07  6.7688e-09  1.8241e-09  6.4536e-06  5.8565e-07  7.1682e-03 -8.3442e-01  1.5379e-02  5.5287e-01  0:01:57  850
+   160  2.2713e-07  2.9599e-09  5.5128e-10  2.5061e-06  3.1612e-07  7.1641e-03 -8.3441e-01  1.5385e-02  5.5283e-01  0:01:40  840
+   170  1.1539e-07  1.3258e-09  3.0915e-10  1.0009e-06  1.7608e-07  7.1581e-03 -8.3445e-01  1.5383e-02  5.5282e-01  0:01:34  830
+   180  5.9351e-08  5.5840e-10  1.4015e-10  3.8479e-07  9.9984e-08  7.1562e-03 -8.3446e-01  1.5381e-02  5.5283e-01  0:01:38  820
+   190  2.8119e-08  2.3715e-10  6.2765e-11  1.7301e-07  5.9490e-08  7.1555e-03 -8.3446e-01  1.5381e-02  5.5283e-01  0:01:42  810
+   200  1.3253e-08  9.5396e-11  2.4362e-11  8.9257e-08  2.3652e-08  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:39  800
+   210  5.6470e-09  3.7976e-11  9.6156e-12  4.2676e-08  8.9228e-09  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:39  790
+   220  2.0446e-09  1.3328e-11  3.5179e-12  1.6952e-08  3.0202e-09  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:39  780
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   230  6.8397e-10  5.2684e-12  1.2398e-12  6.8971e-09  1.1304e-09  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:38  770
+   240  2.3946e-10  2.3225e-12  4.5042e-13  2.9426e-09  3.3778e-10  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:29  760
+   250  8.8429e-11  1.0428e-12  1.6248e-13  1.2663e-09  1.2936e-10  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:23  750
+   260  2.9862e-11  4.6554e-13  6.8751e-14  5.1818e-10  4.3410e-11  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:21  740
+   270  9.4197e-12  1.9958e-13  2.5255e-14  2.0462e-10  1.2151e-11  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:21  730
+   280  3.3295e-12  8.9964e-14  1.0116e-14  8.1173e-11  4.5300e-12  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:29  720
+   290  1.4010e-12  4.3906e-14  5.2367e-15  3.1699e-11  1.0974e-12  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:28  710
+   300  6.4802e-13  2.1778e-14  2.1253e-15  1.4484e-11  4.5930e-13  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:28  700
+   310  2.8641e-13  1.2018e-14  1.0565e-15  7.5542e-12  2.2136e-13  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:26  690
+   320  1.3708e-13  6.7801e-15  5.8685e-16  4.1527e-12  1.4508e-13  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:26  680
+   330  7.2421e-14  3.9026e-15  3.2219e-16  2.2665e-12  7.8733e-14  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:24  670
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   340  3.9995e-14  2.2509e-15  1.8616e-16  1.2637e-12  4.6902e-14  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:31  660
+   350  2.3405e-14  1.3133e-15  1.0981e-16  7.1692e-13  2.8593e-14  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:32  650
+   360  1.4045e-14  7.7388e-16  6.5471e-17  4.1187e-13  1.7554e-14  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:30  640
+   370  9.3506e-15  4.6005e-16  3.9500e-17  2.3951e-13  1.0811e-14  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:30  630
+   380  6.9080e-15  2.7607e-16  2.4276e-17  1.4024e-13  6.9476e-15  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:19  620
+   390  5.3805e-15  1.6721e-16  1.5203e-17  8.2809e-14  3.8518e-15  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:14  610
+   400  4.5508e-15  1.0290e-16  9.9501e-18  4.8694e-14  2.7789e-15  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:08  600
+   410  4.0135e-15  6.4361e-17  6.6826e-18  2.8845e-14  1.7162e-15  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:05  590
+   420  3.6864e-15  4.1310e-17  4.7291e-18  1.7125e-14  1.1008e-15  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:02  580
+   430  3.5057e-15  2.7618e-17  3.5504e-18  1.0172e-14  7.1092e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:02  570
+   440  3.3011e-15  1.9530e-17  2.8773e-18  6.0721e-15  5.0620e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:02  560
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   450  3.1928e-15  1.4807e-17  2.4420e-18  3.5900e-15  3.1839e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:02  550
+   460  3.1526e-15  1.2024e-17  2.2493e-18  2.2340e-15  2.8175e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:53  540
+   470  3.0856e-15  1.0284e-17  2.0798e-18  1.3984e-15  2.2290e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:01:21  530
+   480  3.0578e-15  9.0979e-18  1.9800e-18  8.8942e-16  1.9350e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:53  520
+   490  3.1007e-15  8.4613e-18  1.9428e-18  5.9404e-16  1.7911e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:49  510
+   500  2.9565e-15  8.0682e-18  1.8916e-18  4.2206e-16  1.7078e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:47  500
+   510  3.0454e-15  7.9149e-18  1.8633e-18  3.1005e-16  1.6687e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:46  490
+   520  2.9518e-15  7.7553e-18  1.8483e-18  2.4844e-16  1.6034e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:45  480
+   530  2.9849e-15  7.6746e-18  1.8252e-18  2.0279e-16  1.5631e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:44  470
+   540  2.9985e-15  7.6123e-18  1.8205e-18  1.7782e-16  1.4989e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:45  460
+   550  2.9637e-15  7.5720e-18  1.8121e-18  1.6545e-16  1.5024e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:43  450
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   560  2.9432e-15  7.5984e-18  1.8217e-18  1.5680e-16  1.5911e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:42  440
+   570  2.9264e-15  7.5181e-18  1.8164e-18  1.4796e-16  1.5442e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:41  430
+   580  3.0104e-15  7.5900e-18  1.8265e-18  1.4227e-16  1.5316e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:41  420
+   590  3.0066e-15  7.5104e-18  1.8213e-18  1.5076e-16  1.5636e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:39  410
+   600  2.9628e-15  7.5963e-18  1.8244e-18  1.3922e-16  1.4756e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:37  400
+   610  2.9538e-15  7.5011e-18  1.7968e-18  1.4551e-16  1.5045e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:37  390
+   620  2.9578e-15  7.5336e-18  1.8389e-18  1.4192e-16  1.4591e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:35  380
+   630  2.9417e-15  7.4926e-18  1.8090e-18  1.4165e-16  1.5507e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:35  370
+   640  3.0389e-15  7.5324e-18  1.8090e-18  1.3996e-16  1.4746e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:35  360
+   650  2.9911e-15  7.5147e-18  1.8197e-18  1.4370e-16  1.4575e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:34  350
+   660  2.9541e-15  7.5799e-18  1.8158e-18  1.3852e-16  1.4478e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:32  340
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   670  3.0711e-15  7.4606e-18  1.8157e-18  1.4188e-16  1.4942e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:44  330
+   680  2.9793e-15  7.5464e-18  1.8253e-18  1.4106e-16  1.4642e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:31  320
+   690  2.9633e-15  7.5262e-18  1.8054e-18  1.4054e-16  1.4836e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:30  310
+   700  3.0037e-15  7.5171e-18  1.8193e-18  1.3747e-16  1.5556e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:28  300
+   710  2.9883e-15  7.5770e-18  1.8468e-18  1.4045e-16  1.5289e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:29  290
+   720  2.9337e-15  7.5349e-18  1.8177e-18  1.3747e-16  1.5425e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:28  280
+   730  2.9537e-15  7.5574e-18  1.8222e-18  1.4263e-16  1.4348e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:28  270
+   740  2.9667e-15  7.5074e-18  1.8153e-18  1.3961e-16  1.4534e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:26  260
+   750  2.9632e-15  7.5117e-18  1.7997e-18  1.3952e-16  1.4930e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:25  250
+   760  2.9981e-15  7.5588e-18  1.7993e-18  1.4105e-16  1.4635e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:23  240
+   770  2.9791e-15  7.5567e-18  1.8146e-18  1.4242e-16  1.4676e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:22  230
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   780  2.9634e-15  7.4469e-18  1.8269e-18  1.3985e-16  1.4991e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:21  220
+   790  2.9872e-15  7.5149e-18  1.8160e-18  1.4370e-16  1.5032e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:20  210
+   800  2.9953e-15  7.4970e-18  1.7999e-18  1.4172e-16  1.5366e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:20  200
+   810  2.9507e-15  7.5701e-18  1.8212e-18  1.4341e-16  1.4775e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:19  190
+   820  2.9900e-15  7.5174e-18  1.7883e-18  1.4353e-16  1.5097e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:17  180
+   830  2.9842e-15  7.5644e-18  1.8099e-18  1.4081e-16  1.5248e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:16  170
+   840  2.9790e-15  7.5118e-18  1.8112e-18  1.4048e-16  1.4011e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:15  160
+   850  3.0053e-15  7.5790e-18  1.8231e-18  1.4302e-16  1.5261e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:14  150
+   860  2.9760e-15  7.5689e-18  1.8236e-18  1.4436e-16  1.5050e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:15  140
+   870  2.9555e-15  7.5714e-18  1.8301e-18  1.3977e-16  1.5132e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:16  130
+   880  2.9528e-15  7.5794e-18  1.8189e-18  1.3696e-16  1.5767e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:12  120
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   890  3.0770e-15  7.5225e-18  1.8035e-18  1.3665e-16  1.5383e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:11  110
+   900  2.9685e-15  7.5013e-18  1.8156e-18  1.4702e-16  1.4456e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:10  100
+   910  2.9722e-15  7.5467e-18  1.8323e-18  1.4247e-16  1.5233e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:09   90
+   920  3.0024e-15  7.4964e-18  1.8277e-18  1.4313e-16  1.4923e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:08   80
+   930  3.0270e-15  7.5466e-18  1.8203e-18  1.3766e-16  1.4736e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:07   70
+   940  2.9951e-15  7.4725e-18  1.8141e-18  1.4421e-16  1.5703e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:06   60
+   950  2.9684e-15  7.5887e-18  1.8225e-18  1.4347e-16  1.5092e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:05   50
+   960  2.9476e-15  7.5467e-18  1.8068e-18  1.3876e-16  1.4547e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:04   40
+   970  2.9898e-15  7.5573e-18  1.8240e-18  1.4239e-16  1.5581e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:03   30
+   980  2.9594e-15  7.5291e-18  1.8187e-18  1.4502e-16  1.5175e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:02   20
+   990  2.9500e-15  7.5235e-18  1.8171e-18  1.4405e-16  1.5242e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:01   10
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+  1000  2.9744e-15  7.5716e-18  1.8109e-18  1.4314e-16  1.5589e-16  7.1551e-03 -8.3447e-01  1.5380e-02  5.5283e-01  0:00:00    0
+
+> /file/stop-transcript

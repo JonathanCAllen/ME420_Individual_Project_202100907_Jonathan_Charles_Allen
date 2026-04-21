@@ -1,0 +1,50 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.602416e-06
+	3		1.460412e-06
+	4		9.947675e-07
+	5		7.083296e-07
+	6		5.899083e-07
+	7		4.093758e-07
+	8		3.550930e-07
+	9		2.679753e-07
+	10		2.075678e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  1.2587e-01  3.1147e-05  1.3722e-04  6.3224e-01  3.1955e-01  6.2598e-02  9.1926e-01  1.6236e-02  2.6815e+00  0:02:22  990
+    20  3.7978e-03  2.6610e-06  2.8524e-06  4.9706e-02  7.8239e-02  8.5170e-03  7.1421e-01  1.5245e-02  1.5789e+00  0:02:17  980
+    30  2.3892e-04  3.3463e-06  1.7957e-06  6.3997e-03  5.1284e-03  2.3382e-02  8.2133e-01  1.4276e-02  1.2247e+00  0:03:24  970
+    40  4.0420e-05  9.4417e-07  2.9150e-07  4.1555e-04  1.6822e-03  3.2229e-02  9.1853e-01  1.0866e-02  1.3672e+00  0:04:02  960
+    50  1.9245e-05  3.7822e-07  1.1012e-07  4.3047e-04  6.2125e-04  2.3162e-02  8.6481e-01  1.2531e-02  1.4230e+00  0:03:40  950
+!   50 solution is converged
+
+> /file/stop-transcript

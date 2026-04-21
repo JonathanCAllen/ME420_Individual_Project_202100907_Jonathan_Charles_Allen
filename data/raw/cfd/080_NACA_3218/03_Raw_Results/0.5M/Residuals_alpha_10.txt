@@ -1,0 +1,78 @@
+Transcript Start Time:  16:33:18, 15 Apr 2026 GMT Summer Time 
+Current Directory: "C:\Users\Public\080_NACA_3218\02_Automation"
+
+Build Time: Nov 26 2024 13:23:52 EST  Build Id: 10210 
+Executable Path: C:/PROGRA~1/ANSYSI~1/v251/fluent/ntbin/win64/fluent.exe
+
+----------------------------------------------------------------------------------
+ID    Hostname        Core  O.S.         PID     Vendor                          
+----------------------------------------------------------------------------------
+n5    CML-JWR411X-CC  6/20  Windows-x64  135592  Intel(R) Core(TM) i5-14500      
+n4    CML-JWR411X-CC  5/20  Windows-x64  143496  Intel(R) Core(TM) i5-14500      
+n3    CML-JWR411X-CC  4/20  Windows-x64  137596  Intel(R) Core(TM) i5-14500      
+n2    CML-JWR411X-CC  3/20  Windows-x64  144168  Intel(R) Core(TM) i5-14500      
+n1    CML-JWR411X-CC  2/20  Windows-x64  138680  Intel(R) Core(TM) i5-14500      
+n0*   CML-JWR411X-CC  1/20  Windows-x64  144008  Intel(R) Core(TM) i5-14500      
+host  CML-JWR411X-CC        Windows-x64  134136  Intel(R) Core(TM) i5-14500      
+
+MPI Option Selected: intel
+Selected system interconnect: default
+----------------------------------------------------------------------------------
+
+Cortex Process ID: 144576 
+License Server Path: 1055@ansys.license.strath.ac.uk 
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.466573e-06
+        Stabilizing ads-0 to enhance linear solver robustness.
+	3		1.436113e-06
+	4		3.947586e-08
+	5		9.501570e-07
+	6		7.296343e-07
+	7		4.979993e-07
+	8		4.315192e-07
+	9		3.321949e-07
+	10		2.526417e-07
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+    10  3.9359e-02  2.0063e-05  1.1488e-04  6.8923e-03  1.6503e-01  5.9853e-02  1.0367e+00  7.3919e-02  3.5220e-01  0:02:15  990
+    20  1.1264e-03  1.2547e-05  7.7187e-06  6.6800e-03  1.2107e-04 -7.2514e-03  5.6023e-02  8.3398e-02  1.3441e-01  0:02:46  980
+    30  6.1583e-04  1.5160e-05  8.4140e-06  8.9244e-03  1.5280e-04 -7.8996e-03  3.0086e-01  8.7125e-02  1.4914e-01  0:03:01  970
+    40  5.6375e-04  1.5481e-05  6.8452e-06  9.7400e-03  1.5392e-04  5.9009e-03 -1.3922e-01  9.1708e-02  1.3137e-01  0:02:56  960
+    50  1.5614e-04  4.5723e-06  1.4105e-06  4.5414e-03  6.8568e-05 -1.4234e-02  7.7290e-01  3.9552e-02  1.8641e-01  0:03:35  950
+    60  8.9623e-05  1.9384e-06  6.7991e-07  1.3540e-03  2.0727e-05  1.3829e-02  1.1636e+00  2.8777e-02  1.9943e-01  0:02:50  940
+    70  3.8169e-05  6.6255e-07  2.0546e-07  7.1245e-04  6.6599e-06  5.8790e-03  1.1212e+00  2.6931e-02  2.0071e-01  0:02:34  930
+!   70 solution is converged
+
+> /file/stop-transcript
+Transcript Stop Time:  16:33:32, 15 Apr 2026 GMT Summer Time 
+Total Transcript Time: 0 Minute 14 Second.

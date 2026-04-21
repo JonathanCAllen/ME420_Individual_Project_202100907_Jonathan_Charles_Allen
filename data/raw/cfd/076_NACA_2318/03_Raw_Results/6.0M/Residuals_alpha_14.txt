@@ -1,0 +1,889 @@
+
+
+> /mesh/size-info
+
+Mesh Size
+
+Level    Cells    Faces    Nodes   Partitions
+    0   140000   280800   140800            6
+
+ 1 cell zone, 5 face zones.
+
+> ; Hybrid Initialization for stability
+/solve/initialize/hyb-initialization
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		2.447518e-07
+	3		6.835506e-08
+	4		4.879825e-08
+	5		4.293878e-08
+	6		3.925573e-08
+	7		3.635707e-08
+	8		3.387710e-08
+	9		3.168492e-08
+	10		2.971513e-08
+
+Hybrid initialization is done.
+
+> ; Network throttle
+/solve/set/reporting-interval 10
+
+> /solve/iterate 1000
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 4 cells 
+    10  5.6866e-01  5.6845e-04  2.1362e-03  1.2689e-01  1.9380e-01 -6.4031e+02 -3.4813e+03 -2.8505e+03  1.6450e+02  0:02:29  990
+
+ Reversed flow on 362 faces (56.1% area) of pressure-outlet 6.
+    20  1.3803e-01  3.0913e-04  3.4435e-04  4.2646e-03  6.0186e-02 -3.1445e+01 -1.5653e+03 -7.8619e+02  6.1459e+01  0:02:34  980
+
+ Reversed flow on 377 faces (64.0% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 28 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 122 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 10650 cells 
+    30  3.7866e-02  6.0939e-05  4.7125e-05  2.1542e-03  2.5994e-02 -7.2236e+01 -1.5859e+03 -6.3152e+02  5.7573e+01  0:02:25  970
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 20711 cells 
+
+ Reversed flow on 383 faces (63.6% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 25177 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 32892 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39148 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43302 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45617 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47144 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47473 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47004 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46006 cells 
+    40  2.2831e-02  2.2954e-05  1.4897e-05  2.6523e-04  7.2584e-03 -9.5236e+01 -2.4233e+02 -7.4550e+01  3.7391e+01  0:02:36  960
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44730 cells 
+
+ Reversed flow on 363 faces (43.5% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43437 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42435 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41463 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40579 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40102 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39896 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39568 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39329 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39253 cells 
+    50  1.0790e-02  7.7282e-06  7.0141e-06  7.7742e-05  1.7424e-03 -2.0589e+02  1.4502e+03 -1.4788e+02  6.6010e+01  0:02:41  950
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39467 cells 
+
+ Reversed flow on 8 faces (12.8% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39784 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40224 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40862 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41285 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41815 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42460 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43091 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43452 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43844 cells 
+    60  1.0492e-02  9.0793e-06  1.3677e-05  1.0996e-04  2.3317e-03 -1.6186e+02  1.0998e+03 -7.0374e+01  5.9548e+01  0:02:35  940
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44427 cells 
+
+ Reversed flow on 63 faces (28.1% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44977 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45515 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45950 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46710 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47210 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47952 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47910 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48325 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48882 cells 
+    70  1.0818e-02  1.3858e-05  9.9040e-06  9.1881e-05  2.7743e-03 -9.7979e+01 -6.0332e+01 -2.8060e+01  3.3947e+01  0:02:30  930
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49440 cells 
+
+ Reversed flow on 382 faces (68.5% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50184 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50554 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50925 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 51274 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 51516 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 51908 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 52188 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 52685 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 53115 cells 
+    80  9.6541e-03  1.5253e-05  1.0286e-05  7.9141e-05  1.3503e-03 -6.9648e+01 -5.6528e+02 -1.4371e+02  2.8075e+01  0:02:07  920
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 53518 cells 
+
+ Reversed flow on 380 faces (57.5% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 53642 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 53736 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 53784 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 53300 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 53063 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 52849 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 52613 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 52630 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 52372 cells 
+    90  7.6656e-03  1.2575e-05  1.2093e-05  8.0521e-05  2.6650e-03 -7.7507e+01 -3.9996e+02 -9.3868e+01  2.9968e+01  0:02:23  910
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 51653 cells 
+
+ Reversed flow on 354 faces (36.9% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50816 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50356 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49651 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48826 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47862 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47199 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46232 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45412 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44678 cells 
+   100  5.8128e-03  7.9000e-06  5.4404e-06  5.2409e-05  1.5306e-03 -1.0550e+02  5.8352e+02 -2.0265e+01  4.5673e+01  0:02:22  900
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44092 cells 
+
+ Reversed flow on 1 face (1.6% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43443 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42865 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42351 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41979 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41580 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41405 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41204 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41322 cells 
+   110  4.8593e-03  5.3650e-06  9.4292e-06  7.4888e-05  1.0378e-03 -1.1499e+02  8.5420e+02 -5.0067e+01  5.2336e+01  0:02:11  890
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41522 cells 
+
+ Reversed flow on 16 faces (22.3% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41830 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42256 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42523 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42834 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43228 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43712 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44103 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44624 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44916 cells 
+   120  6.1725e-03  8.4823e-06  9.7407e-06  7.4222e-05  2.7830e-03 -7.0334e+01  2.7882e+02 -4.0712e+00  3.4817e+01  0:02:20  880
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45520 cells 
+
+ Reversed flow on 368 faces (56.3% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46121 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46745 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47178 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47690 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47886 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48346 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48643 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48963 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49401 cells 
+   130  5.6286e-03  1.0452e-05  4.4063e-06  4.9391e-05  1.0060e-03 -5.0329e+01 -9.4441e+01 -2.2405e+01  2.4198e+01  0:02:11  870
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49750 cells 
+
+ Reversed flow on 387 faces (73.1% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50075 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50328 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50796 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50941 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 51022 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 51094 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50993 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50994 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50783 cells 
+   140  4.0654e-03  5.7854e-06  7.8122e-06  5.0098e-05  2.0038e-03 -5.2923e+01 -1.0271e+02 -2.5581e+01  2.2760e+01  0:02:10  860
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50468 cells 
+
+ Reversed flow on 104 faces (0.1% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 50043 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49582 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49105 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48563 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48117 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47499 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46831 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46230 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45584 cells 
+   150  4.0840e-03  7.2223e-06  4.9167e-06  3.8121e-05  1.2458e-03 -6.3275e+01  3.2334e+02 -9.7345e-01  3.5063e+01  0:02:20  850
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44991 cells 
+
+ Reversed flow on 4 faces (9.4% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44423 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43915 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43689 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43221 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42927 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42595 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42431 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42248 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42009 cells 
+   160  3.5487e-03  5.2069e-06  8.1901e-06  5.8691e-05  1.6687e-03 -5.8307e+01  4.9927e+02 -1.4796e+01  4.0307e+01  0:02:07  840
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41950 cells 
+
+ Reversed flow on 13 faces (25.6% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41969 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42038 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42136 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42211 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42085 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41973 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42069 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41879 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41753 cells 
+   170  4.6453e-03  7.8576e-06  1.1312e-05  6.8872e-05  3.8258e-03 -2.6998e+01  1.5969e+02  1.2473e-01  2.6142e+01  0:02:05  830
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41335 cells 
+
+ Reversed flow on 41 faces (44.8% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40746 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40149 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39862 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39803 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40027 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40615 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41552 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42827 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44746 cells 
+   180  5.4841e-03  1.8978e-05  7.5484e-06  8.6283e-05  1.0587e-03 -1.5848e+01 -2.1797e+01 -5.1707e+00  1.5616e+01  0:02:09  820
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45999 cells 
+
+ Reversed flow on 12 faces (24.2% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46890 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47874 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48376 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48770 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49117 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 49037 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48821 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48745 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 48350 cells 
+   190  4.9364e-03  1.1878e-05  1.2661e-05  7.2201e-05  3.4670e-03 -2.8329e+01  5.2406e+01 -1.3429e+00  2.0363e+01  0:01:59  810
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47786 cells 
+
+ Reversed flow on 6 faces (14.1% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 47090 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 46627 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45867 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45056 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 44461 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43718 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43133 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 42486 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41893 cells 
+   200  4.4657e-03  9.4759e-06  5.1367e-06  5.3684e-05  1.4291e-03 -3.4263e+01  4.2387e+02 -2.3695e+01  3.6091e+01  0:02:01  800
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41349 cells 
+
+ Reversed flow on 12 faces (24.2% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40850 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40564 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 40167 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39867 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39325 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 38386 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 37186 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 36069 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 34766 cells 
+   210  6.2793e-03  1.0820e-05  2.0440e-05  9.5263e-05  5.1566e-03 -1.6850e+00  1.4558e+02 -9.0678e+00  2.3449e+01  0:02:01  790
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 33441 cells 
+
+ Reversed flow on 24 faces (36.7% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 31554 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 28983 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 27243 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 24864 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 23585 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 22673 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 22455 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 22372 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 22533 cells 
+   220  4.6192e-03  2.8820e-05  1.2022e-05  1.8489e-04  6.0080e-04 -1.3127e-01  3.1114e+01  5.2776e-01  1.0228e+01  0:01:50  780
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 22781 cells 
+
+ Reversed flow on 14 faces (26.9% area) of pressure-outlet 6.
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 23154 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 23527 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 24041 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 25476 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 28371 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 30554 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 32330 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 33798 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 35113 cells 
+   230  3.5015e-03  1.2399e-05  1.3588e-05  1.6517e-04  1.7716e-03 -1.5962e+00  5.4622e+01 -1.4650e+00  1.3109e+01  0:01:50  770
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 36164 cells 
+
+ Reversed flow on 17 faces (30.5% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 36926 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 37331 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 37578 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 37418 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 37312 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 37334 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 36924 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 37543 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 39602 cells 
+   240  8.3458e-03  2.1465e-05  6.2733e-06  8.2995e-05  1.9548e-03  7.2234e+00  1.1375e+02 -2.6336e+01  2.1661e+01  0:01:47  760
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41039 cells 
+
+ Reversed flow on 19 faces (32.5% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 38848 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 35610 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 34034 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 32243 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 29776 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 26267 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 23595 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 18674 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 15935 cells 
+   250  1.9175e-02  2.4197e-05  9.7193e-06  5.8999e-05  6.3565e-04  1.5757e+00  7.2047e+00 -1.4209e+00  6.8937e+00  0:01:52  750
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 14078 cells 
+
+ Reversed flow on 1 face (2.7% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 14154 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 13883 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 13262 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 12188 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 10888 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 4942 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 2392 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 1383 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 1156 cells 
+   260  1.1501e-02  3.7227e-06  4.0955e-06  1.7711e-05  4.0114e-04  3.8393e-02  5.0587e-01  1.7571e-01  2.0005e+00  0:02:37  740
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 940 cells 
+
+ Reversed flow on 67 faces (16.9% area) of pressure-outlet 6.
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 917 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 629 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 546 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 254 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 166 cells 
+   270  5.1568e-04  3.3302e-06  3.9600e-06  1.5539e-05  2.9151e-03 -4.6217e-03  8.6319e-01  7.7205e-02  1.8492e+00  0:03:45  730
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 3 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 11 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 15 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 18 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 21 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 23 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 25 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 28 cells 
+   280  7.4183e-05  1.1590e-06  2.1872e-06  1.8213e-06  5.7364e-04  1.9293e-02  1.5799e+00  2.8913e-02  2.0651e+00  0:04:17  720
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 30 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 32 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 34 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 38 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 41 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 45 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 64 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 79 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 95 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 118 cells 
+   290  2.9878e-05  6.0754e-07  1.4126e-06  8.5863e-07  2.3439e-04  8.0105e-03  1.5195e+00  2.2637e-02  2.1687e+00  0:03:57  710
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 190 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+   300  1.2919e-05  4.2509e-07  1.0963e-06  4.9683e-07  3.0524e-05  3.1289e-03  1.4714e+00  2.4962e-02  2.1805e+00  0:04:27  700
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 252 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 252 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 252 cells 
+   310  7.3085e-06  3.6299e-07  8.8988e-07  2.5785e-07  1.3610e-05  4.4109e-03  1.4787e+00  2.5485e-02  2.1960e+00  0:04:47  690
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 251 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 250 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 249 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 249 cells 
+   320  4.8364e-06  3.4256e-07  7.2444e-07  1.3343e-07  5.9050e-06  4.4361e-03  1.4788e+00  2.5450e-02  2.2014e+00  0:04:47  680
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 249 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 248 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 248 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 248 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 248 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 247 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 247 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 246 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 246 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 245 cells 
+   330  3.5670e-06  3.3460e-07  5.9533e-07  2.2501e-07  3.4569e-06  4.3841e-03  1.4781e+00  2.5504e-02  2.2026e+00  0:04:39  670
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 245 cells 
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 244 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 244 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 243 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 242 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 241 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 241 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 240 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 239 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 238 cells 
+   340  3.1260e-06  3.2992e-07  4.9268e-07  3.2018e-07  2.3607e-06  4.4175e-03  1.4783e+00  2.5523e-02  2.2033e+00  0:04:39  660
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 237 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 237 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 236 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 235 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 234 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 232 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 230 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 229 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 228 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 227 cells 
+   350  3.0956e-06  3.2361e-07  4.0734e-07  4.1126e-07  1.6609e-06  4.4257e-03  1.4784e+00  2.5527e-02  2.2035e+00  0:04:37  650
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 225 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 224 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 221 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 219 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 217 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 215 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 212 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 208 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 205 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 201 cells 
+   360  3.2567e-06  3.1840e-07  3.3297e-07  5.2258e-07  1.3830e-06  4.4161e-03  1.4782e+00  2.5539e-02  2.2035e+00  0:04:45  640
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 195 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 188 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 175 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 136 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 61 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 43 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 32 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 23 cells 
+
+ turbulent viscosity limited to viscosity ratio of 1.000000e+05 in 14 cells 
+   370  2.3577e-06  3.0688e-07  2.7665e-07  6.5277e-07  1.4719e-06  4.4191e-03  1.4782e+00  2.5555e-02  2.2035e+00  0:04:35  630
+   380  2.2253e-06  3.1569e-07  2.4253e-07  8.2841e-07  7.4146e-07  4.4433e-03  1.4783e+00  2.5563e-02  2.2036e+00  0:04:24  620
+   390  2.1784e-06  3.3176e-07  2.1383e-07  1.0474e-06  5.6654e-07  4.4421e-03  1.4783e+00  2.5571e-02  2.2036e+00  0:04:11  610
+   400  2.1700e-06  3.5651e-07  1.8896e-07  1.3465e-06  5.2454e-07  4.4463e-03  1.4783e+00  2.5579e-02  2.2035e+00  0:04:08  600
+   410  2.3303e-06  3.9440e-07  1.6653e-07  1.8062e-06  9.7457e-07  4.4533e-03  1.4783e+00  2.5587e-02  2.2035e+00  0:04:01  590
+   420  2.6606e-06  4.6129e-07  1.4650e-07  2.6689e-06  1.1389e-06  4.4538e-03  1.4783e+00  2.5590e-02  2.2035e+00  0:03:48  580
+   430  3.0636e-06  5.7845e-07  1.2370e-07  4.6293e-06  9.2938e-07  4.4537e-03  1.4783e+00  2.5594e-02  2.2034e+00  0:03:50  570
+   440  4.5442e-06  8.5090e-07  1.0047e-07  1.2966e-05  1.5435e-06  4.4717e-03  1.4784e+00  2.5600e-02  2.2035e+00  0:03:54  560
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+        Stabilizing pressure coupled to enhance linear solver robustness.
+   450  8.3537e-06  8.6629e-07  3.3018e-07  6.3597e-05  4.7341e-05  4.6029e-03  1.4796e+00  2.5590e-02  2.2036e+00  0:03:23  550
+   460  7.2319e-07  3.7199e-08  2.9847e-08  1.6593e-05  1.1682e-05  4.4917e-03  1.4789e+00  2.5533e-02  2.2043e+00  0:01:31  540
+   470  9.6236e-08  5.9083e-09  2.0266e-09  8.1185e-06  1.8303e-06  4.4572e-03  1.4786e+00  2.5554e-02  2.2038e+00  0:01:09  530
+   480  3.4580e-08  2.6786e-09  1.0174e-09  4.8986e-06  8.4289e-07  4.4280e-03  1.4784e+00  2.5558e-02  2.2037e+00  0:01:03  520
+   490  1.4630e-08  1.3030e-09  3.6868e-10  2.7301e-06  2.4945e-07  4.4261e-03  1.4784e+00  2.5560e-02  2.2036e+00  0:00:55  510
+   500  6.6496e-09  5.4332e-10  1.7514e-10  1.5139e-06  1.0983e-07  4.4217e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:57  500
+   510  2.7504e-09  2.4423e-10  6.7623e-11  8.1272e-07  4.2296e-08  4.4217e-03  1.4784e+00  2.5560e-02  2.2036e+00  0:00:54  490
+   520  1.1349e-09  9.9699e-11  2.9214e-11  3.8232e-07  2.3453e-08  4.4211e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:55  480
+   530  4.5341e-10  4.2801e-11  1.2293e-11  1.8247e-07  1.0377e-08  4.4211e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:51  470
+   540  1.8338e-10  1.8296e-11  5.5051e-12  8.1245e-08  7.1977e-09  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:55  460
+   550  8.0972e-11  7.3993e-12  2.1905e-12  3.4470e-08  3.0192e-09  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:50  450
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   560  3.4601e-11  3.4792e-12  1.0666e-12  1.4963e-08  1.8397e-09  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:01:00  440
+   570  1.6860e-11  1.6335e-12  4.9715e-13  6.2655e-09  9.1671e-10  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:47  430
+   580  6.5152e-12  6.0607e-13  1.6357e-13  2.7738e-09  5.9861e-10  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:48  420
+   590  3.9502e-12  3.4534e-13  1.2521e-13  1.3217e-09  3.0337e-10  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:51  410
+   600  1.6930e-12  1.3678e-13  3.8550e-14  6.4182e-10  2.0188e-10  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:48  400
+   610  9.4637e-13  7.7639e-14  2.9325e-14  3.2408e-10  1.0053e-10  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:53  390
+   620  4.4352e-13  3.9925e-14  1.0055e-14  1.5307e-10  5.3782e-11  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:45  380
+   630  2.3682e-13  2.0186e-14  6.3106e-15  6.9769e-11  2.5329e-11  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:45  370
+   640  1.1012e-13  1.0812e-14  2.6774e-15  3.5177e-11  1.3753e-11  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:44  360
+   650  5.4318e-14  5.2599e-15  1.3495e-15  1.8268e-11  6.0892e-12  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:45  350
+   660  2.4066e-14  2.5421e-15  5.6147e-16  9.2622e-12  2.9656e-12  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:38  340
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   670  1.1462e-14  1.1844e-15  2.4898e-16  4.3284e-12  1.4607e-12  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:37  330
+   680  5.5750e-15  6.4316e-16  1.8298e-16  2.0480e-12  6.4870e-13  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:40  320
+   690  2.7280e-15  2.8928e-16  7.0635e-17  8.1610e-13  3.1637e-13  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:38  310
+   700  1.7737e-15  1.4646e-16  3.7940e-17  3.4053e-13  1.2498e-13  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:36  300
+   710  1.2742e-15  8.6631e-17  1.8814e-17  1.5109e-13  6.6918e-14  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:32  290
+   720  1.0486e-15  5.4124e-17  1.2242e-17  8.0760e-14  3.3027e-14  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:30  280
+   730  9.3704e-16  3.8163e-17  8.2743e-18  5.0794e-14  1.8239e-14  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:28  270
+   740  8.4809e-16  2.6176e-17  5.7034e-18  3.1457e-14  1.0260e-14  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:28  260
+   750  7.8906e-16  2.0135e-17  4.6197e-18  1.8255e-14  5.5643e-15  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:24  250
+   760  7.4741e-16  1.6194e-17  3.9644e-18  1.0353e-14  3.8468e-15  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:22  240
+   770  7.1967e-16  1.3822e-17  3.5416e-18  5.6293e-15  2.6234e-15  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:22  230
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   780  7.3018e-16  1.2405e-17  3.3364e-18  3.2377e-15  1.8468e-15  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:23  220
+   790  7.0492e-16  1.1563e-17  3.2395e-18  1.9535e-15  1.3179e-15  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:20  210
+   800  7.0935e-16  1.1126e-17  3.1845e-18  1.1696e-15  9.9961e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:18  200
+   810  7.0830e-16  1.0694e-17  3.1486e-18  7.8472e-16  7.9680e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:18  190
+   820  7.0022e-16  1.0542e-17  3.1065e-18  5.4993e-16  6.5787e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:17  180
+   830  6.9802e-16  1.0294e-17  3.1071e-18  4.2450e-16  5.5171e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:16  170
+   840  7.0772e-16  1.0296e-17  3.0922e-18  3.5516e-16  4.9200e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:15  160
+   850  6.9681e-16  1.0202e-17  3.0519e-18  3.0412e-16  4.4629e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:14  150
+   860  6.9785e-16  1.0168e-17  3.0421e-18  2.6797e-16  4.2402e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:13  140
+   870  6.9172e-16  1.0087e-17  3.0344e-18  2.3702e-16  4.2578e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:13  130
+   880  7.0317e-16  1.0183e-17  3.1060e-18  2.2021e-16  4.3275e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:11  120
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+   890  6.9219e-16  1.0134e-17  3.0380e-18  1.9631e-16  3.8407e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:10  110
+   900  6.8482e-16  1.0067e-17  3.0308e-18  1.9295e-16  4.0438e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:09  100
+   910  6.8899e-16  1.0062e-17  3.0554e-18  1.9173e-16  3.9894e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:08   90
+   920  6.9349e-16  1.0032e-17  3.0190e-18  1.9303e-16  3.7661e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:07   80
+   930  6.9413e-16  1.0099e-17  3.0560e-18  1.8392e-16  3.9424e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:06   70
+   940  6.8984e-16  1.0019e-17  3.0247e-18  1.8023e-16  3.6983e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:05   60
+   950  7.1634e-16  1.0063e-17  3.0370e-18  1.8179e-16  3.7765e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:05   50
+   960  7.1212e-16  1.0130e-17  3.0653e-18  1.8216e-16  3.9406e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:04   40
+   970  6.8995e-16  1.0017e-17  3.0380e-18  1.7751e-16  3.8360e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:04   30
+   980  6.9344e-16  1.0081e-17  3.0701e-18  1.8352e-16  3.9459e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:02   20
+   990  6.8347e-16  1.0096e-17  2.9973e-18  1.8369e-16  3.6823e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:01   10
+
+  iter  continuity  x-velocity  y-velocity           k       omega          cm          cl          cd          y+     time/iter
+  1000  6.8573e-16  1.0064e-17  3.0238e-18  1.7828e-16  3.6736e-16  4.4210e-03  1.4783e+00  2.5560e-02  2.2036e+00  0:00:00    0
+
+> /file/stop-transcript
